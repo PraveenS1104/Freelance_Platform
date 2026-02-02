@@ -1,0 +1,157 @@
+/* clienthero.css */
+
+/* --- Keyframe for the new text shine effect --- */
+@keyframes textShine {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+/* --- Keyframe Animations from previous version --- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.hero-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 24px;
+  color: white;
+  text-align: center;
+  min-height: 500px;
+  overflow: hidden;
+
+  /* --- NEW: Background Image Implementation --- */
+  /* This rule applies a semi-transparent dark layer, then the image */
+    background:  url("../assets/workerhero.png"); /* <-- IMPORTANT: Change this path */
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-content {
+  z-index: 2;
+}
+
+/* --- UPDATED: Hero Greeting with Text Shine Effect --- */
+.hero-greeting {
+  font-size: 3.5rem; /* Slightly larger for more impact */
+  font-weight: 800;
+  animation: fadeInUp 0.8s ease-out forwards;
+
+  /* Text Gradient Styling */
+  background: linear-gradient(
+    90deg,
+    #d1d5db, /* Light gray */
+    #ffffff, /* White */
+    #d1d5db /* Light gray */
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% auto;
+
+  /* Applying the shine animation */
+  animation: textShine 5s linear infinite, fadeInUp 0.8s ease-out forwards;
+}
+
+.hero-subheading {
+  font-size: 1.25rem;
+  margin: 16px auto 32px auto;
+  opacity: 0; /* Start hidden for animation */
+  font-weight: 300;
+  max-width: 550px;
+  animation: fadeInUp 0.8s ease-out 0.2s forwards;
+}
+
+
+
+.trust-elements {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  opacity: 0;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.trust-item:nth-child(1) { animation-delay: 0.6s; }
+.trust-item:nth-child(2) { animation-delay: 0.8s; }
+.trust-item:nth-child(3) { animation-delay: 1s; }
+
+.trust-item svg {
+  font-size: 1.2rem;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+  .hero-container { min-height: auto; padding: 80px 20px; }
+  .hero-greeting { font-size: 2.8rem; }
+  .hero-subheading { font-size: 1.1rem; }
+  .cta-button { font-size: 1rem; padding: 14px 28px; }
+  .trust-elements { gap: 16px; margin-top: 32px; }
+  .trust-item { font-size: 0.8rem; }
+}
+/* In clienthero.css */
+
+.cta-button {
+  color: #4f46e5; /* Text color is the primary color */
+  background-color: #ffffff; /* Default background is white */
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 16px 32px;
+  border: 2px solid #ffffff; /* A border to make it pop */
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  
+  /* --- NEW: Gradient Background Setup --- */
+  background-image: linear-gradient(to right, #4f46e5, #6366f1, #a5b4fc, #ffffff);
+  background-size: 300% 100%; /* Make the gradient larger than the button */
+  background-position: right center; /* Start with the white part of the gradient visible */
+  transition: all 0.5s ease-in-out; /* Smooth transition for all properties */
+
+  /* Animation from previous version */
+  opacity: 0;
+  transform: scale(0.9);
+  animation: scaleIn 0.6s ease-out 0.4s forwards;
+}
+
+.cta-button:hover {
+  background-position: left center; /* Slide the gradient to the left on hover */
+  color: #ffffff; /* Change text color to white */
+  transform: translateY(-2px); /* Keep a subtle lift effect */
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2); /* Enhance shadow on hover */
+}

@@ -1,0 +1,342 @@
+/* Filename: src/Styles/AccountOverview.css */
+
+.overview-container {
+  background-color: #f9fafb; /* A very light gray background */
+  padding: 64px 24px;
+}
+
+.overview-heading {
+  text-align: center;
+  font-size: 2.25rem; /* 36px */
+  font-weight: 700;
+  color: #111827; /* Dark gray */
+  margin-bottom: 48px;
+}
+
+.stats-grid {
+  display: grid;
+  /* Creates a responsive grid that wraps automatically on smaller screens */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stat-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #e5e7eb; /* Subtle border */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.1),
+    0 4px 6px -2px rgba(79, 70, 229, 0.05); /* Shadow using your primary color */
+}
+
+.stat-icon-wrapper {
+  flex-shrink: 0; /* Prevents icon from shrinking */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+/* --- Color classes for each icon --- */
+.stat-icon-wrapper.posted {
+  background-color: #e0e7ff; /* Light indigo */
+  color: #4338ca; /* Dark indigo */
+}
+.stat-icon-wrapper.active {
+  background-color: #d1fae5; /* Light green */
+  color: #047857; /* Dark green */
+}
+.stat-icon-wrapper.completed {
+  background-color: #fee2e2; /* Light red */
+  color: #b91c1c; /* Dark red */
+}
+
+.stat-info {
+  line-height: 1.2;
+}
+
+.stat-number {
+  display: block;
+  font-size: 2.5rem; /* 40px */
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.stat-label {
+  font-size: 1rem; /* 16px */
+  color: #6b7280; /* Medium gray */
+  margin: 0;
+}
+/* Filename: src/Styles/AccountOverview.css */
+
+.overview-container {
+  background-color: #f9fafb; /* A very light gray background */
+  padding: 64px 24px;
+}
+
+.overview-heading {
+  text-align: center;
+  font-size: 2.25rem; /* 36px */
+  font-weight: 700;
+  color: #111827; /* Dark gray */
+  margin-bottom: 48px;
+}
+
+.stats-grid {
+  display: grid;
+  /* Creates a responsive grid that wraps automatically on smaller screens */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.stat-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid #e5e7eb; /* Subtle border */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05),
+    0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.1),
+    0 4px 6px -2px rgba(79, 70, 229, 0.05); /* Shadow using your primary color */
+  cursor: pointer;
+}
+
+.stat-icon-wrapper {
+  flex-shrink: 0; /* Prevents icon from shrinking */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+/* Color classes for each icon */
+.stat-icon-wrapper.posted {
+  background-color: #e0e7ff; /* Light indigo */
+  color: #4338ca; /* Dark indigo */
+}
+.stat-icon-wrapper.active {
+  background-color: #d1fae5; /* Light green */
+  color: #047857; /* Dark green */
+}
+.stat-icon-wrapper.completed {
+  background-color: #fee2e2; /* Light red */
+  color: #b91c1c; /* Dark red */
+}
+
+.stat-info {
+  line-height: 1.2;
+}
+
+.stat-number {
+  display: block;
+  font-size: 2.5rem; /* 40px */
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.stat-label {
+  font-size: 1rem; /* 16px */
+  color: #6b7280; /* Medium gray */
+  margin: 0;
+  margin-top: 4px;
+}
+
+.stat-details {
+  font-size: 0.875rem; /* 14px */
+  color: #9ca3af; /* Lighter gray for secondary info */
+  margin: 8px 0 0 0;
+  line-height: 1.4;
+}
+/* Filename: src/Styles/InProgressJobs.css */
+
+.in-progress-container {
+  background-color: #ffffff;
+  padding: 64px 24px;
+}
+
+.in-progress-heading {
+  text-align: center;
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 48px;
+}
+
+/* --- Grid for the Job Cards --- */
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Individual Job Card Styling --- */
+.job-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.07);
+}
+
+.job-card-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.worker-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e0e7ff;
+}
+
+.job-info {
+  line-height: 1.3;
+}
+
+.job-service-name {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.worker-name {
+  font-size: 0.9rem;
+  color: #6b7280;
+  margin: 0;
+}
+
+.job-details {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #4b5563;
+  margin-bottom: 8px;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 8px;
+  background-color: #e5e7eb;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #4f46e5; /* Your primary color */
+  border-radius: 99px;
+  transition: width 0.5s ease-in-out;
+}
+
+.progress-text {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #4f46e5;
+  text-align: right;
+  margin-top: 4px;
+}
+
+.job-card-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: auto; /* Pushes actions to the bottom of the card */
+  padding-top: 16px;
+  border-top: 1px solid #f3f4f6;
+}
+
+/* --- Button Styling --- */
+.chat-button, .details-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.chat-button {
+  flex-grow: 1; /* Takes up available space */
+  gap: 8px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.chat-button:hover {
+  background-color: #f9fafb;
+}
+
+.details-button {
+  color: #6b7280;
+}
+
+.details-button:hover {
+  background-color: #f3f4f6;
+}
+
+/* --- Message for when there are no active jobs --- */
+.no-jobs-message {
+  text-align: center;
+  padding: 48px 24px;
+  background-color: #f9fafb;
+  border-radius: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.no-jobs-message p {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #374151;
+  margin: 0;
+}
+
+.no-jobs-message span {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: #6b7280;
+}

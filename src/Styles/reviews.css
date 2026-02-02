@@ -1,0 +1,128 @@
+ * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+          font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .past-work-reviews {
+          width: 100%;
+     
+          margin: 0 auto;
+          padding: 30px 20px;
+        }
+
+        .reviews-header {
+          text-align: center;
+          margin-bottom: 40px;
+        }
+
+        .reviews-header h2 {
+          font-size: 2.5rem;
+          color: #2c3e50;
+          margin-bottom: 10px;
+        }
+
+        .reviews-header p {
+          font-size: 1.2rem;
+          color: #7f8c8d;
+        }
+
+        .reviews-container {
+          display: flex;
+          overflow-x: hidden;
+          gap: 25px;
+          padding: 10px 5px;
+          scroll-behavior: smooth;
+          position: relative;
+        }
+
+        .review-card {
+          flex: 0 0 auto;
+          width: 350px;
+          background: white;
+          border-radius: 15px;
+          box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+          padding: 25px;
+          transition: transform 0.3s ease, box-shadow 0.3s ease;
+          border: 1px solid #eaeaea;
+        }
+
+        .review-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+        }
+
+        .review-content {
+          height: 100%;
+          display: flex;
+          flex-direction: column;
+        }
+
+        .review-meta {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          margin-bottom: 20px;
+        }
+
+        .reviewer-info h4 {
+          font-size: 1.2rem;
+          color: #2c3e50;
+          margin-bottom: 5px;
+        }
+
+        .service-type {
+          font-size: 0.9rem;
+          color: #3498db;
+          font-weight: 500;
+        }
+
+        .stars {
+          display: flex;
+          gap: 3px;
+        }
+
+        .stars .fas {
+          color: #e0e0e0;
+          font-size: 0.9rem;
+        }
+
+        .stars .filled {
+          color: #f39c12;
+        }
+
+        .review-comment {
+          flex-grow: 1;
+          font-style: italic;
+          color: #555;
+          line-height: 1.6;
+          margin-bottom: 20px;
+        }
+
+        .review-date {
+          font-size: 0.85rem;
+          color: #95a5a6;
+          align-self: flex-end;
+        }
+
+        @media (max-width: 768px) {
+          .review-card {
+            width: 300px;
+          }
+
+          .reviews-header h2 {
+            font-size: 2rem;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .review-card {
+            width: 280px;
+            padding: 20px;
+          }
+
+          .reviews-header h2 {
+            font-size: 1.8rem;
+          }
+        }
